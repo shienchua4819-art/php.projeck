@@ -1,0 +1,6 @@
+# Serve uploaded images only — never execute PHP from this folder.
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
